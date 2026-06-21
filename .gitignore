@@ -1,6 +1,7 @@
 .agents/
 skills-lock.json
 node_modules/
+HANDOFF.md
 
 # Miscellaneous
 *.class
@@ -31,7 +32,9 @@ migrate_working_dir/
 **/doc/api/
 **/ios/Flutter/.last_build_id
 .dart_tool/
+.flutter-plugins
 .flutter-plugins-dependencies
+.packages
 .pub-cache/
 .pub/
 /build/

@@ -1,0 +1,26 @@
+{
+  "topics": [
+    {
+      "name": "KNM Facts",
+      "description": "Essential facts for the Knowledge of Dutch Society exam."
+    },
+    {
+      "name": "De vs. Het",
+      "description": "Common nouns and their definite articles."
+    }
+  ],
+  "cards": [
+    {
+      "sourceText": "Belediye",
+      "targetText": "De gemeente",
+      "bridgeText": "The municipality",
+      "topics": ["KNM Facts"]
+    },
+    {
+      "sourceText": "Kitap",
+      "targetText": "Het boek",
+      "bridgeText": "The book",
+      "topics": ["De vs. Het"]
+    }
+  ]
+}
